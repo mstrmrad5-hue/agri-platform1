@@ -1,0 +1,482 @@
+/* ========== تحسينات عامة للهاتف ========== */
+@media (max-width: 768px) {
+  /* جعل جميع العناصر تأخذ عرض الشاشة بالكامل */
+  .categories-section,
+  .featured-section,
+  .products-list,
+  .product-detail,
+  .related-products,
+  .results-header,
+  .filters,
+  .search-bar {
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 15px 10px;
+    box-sizing: border-box;
+  }
+  
+  /* تحسين تخطيط فئات المنتجات للهاتف */
+  .categories-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin: 0;
+  }
+  
+  .category-card {
+    padding: 20px 15px;
+    margin: 0;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .category-icon {
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+  }
+  
+  .category-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+  }
+  
+  .category-card p {
+    font-size: 0.9rem;
+  }
+  
+  /* تحسين تخطيط المنتجات المميزة للهاتف */
+  .products-scroller {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 5px;
+    margin: 0;
+    overflow-x: visible;
+  }
+  
+  .product-card {
+    width: 100%;
+    margin: 0;
+    box-sizing: border-box;
+  }
+  
+  .product-image {
+    height: 160px;
+  }
+  
+  .product-info {
+    padding: 12px;
+  }
+  
+  .product-info h3 {
+    font-size: 1.05rem;
+    margin-bottom: 6px;
+  }
+  
+  .product-company {
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+  }
+  
+  .product-rating {
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+  }
+  
+  .product-price {
+    font-size: 1.1rem;
+  }
+  
+  /* تحسين تخطيط قائمة المنتجات للهاتف */
+  .products-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 10px 5px;
+  }
+  
+  .product-item {
+    padding: 15px;
+    margin: 0;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .product-item .product-image {
+    height: 150px;
+    margin-bottom: 12px;
+  }
+  
+  .product-details h3 {
+    font-size: 1.1rem;
+  }
+  
+  .product-price {
+    font-size: 1.15rem;
+  }
+  
+  .product-action {
+    padding: 12px;
+    font-size: 0.95rem;
+  }
+  
+  /* تحسين تخطيط تفاصيل المنتج للهاتف */
+  .product-detail {
+    margin: 10px 0;
+    border-radius: 0;
+    width: 100%;
+  }
+  
+  .product-gallery {
+    padding: 15px 10px;
+  }
+  
+  .main-image {
+    height: 220px;
+    margin-bottom: 12px;
+  }
+  
+  .image-thumbnails {
+    display: flex;
+    gap: 8px;
+    padding: 8px 0;
+    overflow-x: auto;
+  }
+  
+  .thumbnail {
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+  }
+  
+  .product-info {
+    padding: 15px 12px;
+  }
+  
+  .product-info h1 {
+    font-size: 1.3rem;
+  }
+  
+  .product-price {
+    font-size: 1.4rem;
+  }
+  
+  .meta-item {
+    padding: 10px 0;
+    font-size: 0.95rem;
+  }
+  
+  .product-actions {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .quantity-selector {
+    width: 100%;
+    justify-content: space-between;
+  }
+  
+  .add-to-cart-btn {
+    width: 100%;
+  }
+  
+  /* تحسين التبويبات للهاتف */
+  .product-tabs {
+    padding: 15px 12px;
+  }
+  
+  .tab-headers {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 5px;
+  }
+  
+  .tab-header {
+    min-width: 90px;
+    padding: 12px 10px;
+    font-size: 0.9rem;
+    white-space: nowrap;
+  }
+  
+  .tab-content h3 {
+    font-size: 1.15rem;
+  }
+  
+  .spec-item,
+  .review-item {
+    padding: 12px 0;
+  }
+  
+  .review-summary {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+  
+  /* تحسين المنتجات ذات الصلة للهاتف */
+  .related-products {
+    padding: 20px 12px;
+  }
+  
+  .related-products h2 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+  }
+  
+  /* تحسينات شريط النتائج والترتيب للهاتف */
+  .results-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 10px;
+  }
+  
+  .sort-select {
+    width: 100%;
+  }
+  
+  /* تحسينات الفلترة للهاتف */
+  .filters {
+    padding: 15px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .filters input,
+  .filters select {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+  }
+  
+  #applyFilters {
+    width: 100%;
+  }
+  
+  /* تحسينات شريط البحث للهاتف */
+  .search-bar {
+    padding: 15px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .search-bar input {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+  }
+  
+  #searchBtn {
+    width: 100%;
+  }
+}
+
+/* ========== تحسينات للهواتف صغيرة جدًا ========== */
+@media (max-width: 360px) {
+  .categories-section,
+  .featured-section,
+  .products-list,
+  .product-detail,
+  .related-products {
+    padding: 12px 8px;
+  }
+  
+  .category-card {
+    padding: 18px 12px;
+  }
+  
+  .category-icon {
+    font-size: 2rem;
+  }
+  
+  .category-card h3 {
+    font-size: 1.1rem;
+  }
+  
+  .product-image {
+    height: 140px;
+  }
+  
+  .product-info h3 {
+    font-size: 1rem;
+  }
+  
+  .product-price {
+    font-size: 1.05rem;
+  }
+  
+  .main-image {
+    height: 200px;
+  }
+  
+  .thumbnail {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .product-info h1 {
+    font-size: 1.2rem;
+  }
+  
+  .product-price {
+    font-size: 1.3rem;
+  }
+  
+  .tab-header {
+    min-width: 80px;
+    padding: 10px 8px;
+    font-size: 0.85rem;
+  }
+}
+
+/* ========== تحسينات للوضع الأفقي على الهاتف ========== */
+@media (max-width: 768px) and (orientation: landscape) {
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .products-scroller {
+    flex-direction: row;
+    overflow-x: auto;
+  }
+  
+  .product-card {
+    min-width: 250px;
+  }
+  
+  .products-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .main-image {
+    height: 180px;
+  }
+  
+  .product-gallery {
+    display: flex;
+    gap: 12px;
+  }
+  
+  .image-thumbnails {
+    flex-direction: column;
+    max-height: 180px;
+  }
+  
+  .thumbnail {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .results-header {
+    flex-direction: row;
+    align-items: center;
+  }
+  
+  .sort-select {
+    width: auto;
+    min-width: 150px;
+  }
+  
+  .filters {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .search-bar {
+    flex-direction: row;
+  }
+  
+  .search-bar input {
+    flex-grow: 1;
+  }
+  
+  #searchBtn {
+    width: auto;
+    min-width: 100px;
+  }
+}
+
+/* ========== تحسينات التمرير للهاتف ========== */
+.products-scroller,
+.image-thumbnails,
+.tab-headers {
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.products-scroller::-webkit-scrollbar,
+.image-thumbnails::-webkit-scrollbar,
+.tab-headers::-webkit-scrollbar {
+  display: none;
+}
+
+/* ========== تحسينات الوضع الداكن للهاتف ========== */
+@media (max-width: 768px) {
+  .dark-theme .categories-section,
+  .dark-theme .featured-section,
+  .dark-theme .products-list,
+  .dark-theme .product-detail,
+  .dark-theme .related-products {
+    background: #121212;
+  }
+  
+  .dark-theme .category-card,
+  .dark-theme .product-card,
+  .dark-theme .product-item {
+    background: #1e1e1e;
+    border-color: #333;
+  }
+  
+  .dark-theme .product-image {
+    background: #2a2a2a;
+  }
+}
+
+/* ========== الحفاظ على التنسيق الأصلي للشاشات الكبيرة ========== */
+@media (min-width: 769px) {
+  .categories-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .products-scroller {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .products-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .results-header {
+    flex-direction: row;
+    align-items: center;
+  }
+  
+  .sort-select {
+    width: auto;
+    min-width: 200px;
+  }
+  
+  .filters {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .search-bar {
+    flex-direction: row;
+  }
+  
+  .search-bar input {
+    flex-grow: 1;
+  }
+  
+  #searchBtn {
+    width: auto;
+    min-width: 120px;
+  }
+}

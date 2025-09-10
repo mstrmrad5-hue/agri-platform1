@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تفاصيل المنتج - منصتي الزراعية</title>
+  <link rel="stylesheet" href="css/mobile-only.css">
+  <link rel="stylesheet" href="css/products.css">
+</head>
+<body class="mobile-only">
+  
+  <!-- شريط حالة الاتصال -->
+  <div id="netBanner" class="net-banner" aria-live="polite" hidden></div>
+
+  <!-- الشريط العلوي المخصص للهواتف -->
+  <header id="siteHeader" class="site-header">
+    <button class="back-btn" onclick="history.back()" aria-label="العودة">←</button>
+    <a class="logo" href="index.html" aria-label="الانتقال للشاشة الرئيسية">🌱 تفاصيل المنتج</a>
+    <button id="themeToggle" class="icon-btn" type="button" aria-label="تبديل الوضع">🌓</button>
+
+    <!-- القائمة الجانبية للهاتف -->
+    <nav class="main-nav" aria-label="روابط رئيسية">
+      <a href="index.html">الرئيسية</a>
+      <a href="products.html">المنتجات</a>
+      <a href="#" aria-disabled="true">التوجيهات</a>
+      <a href="#" aria-disabled="true">الدعم</a>
+      <button id="logoutBtn" class="icon-btn" style="display:none;" aria-label="تسجيل الخروج">🔓</button>
+    </nav>
+  </header>
+
+  <!-- ✅ تفاصيل المنتج -->
+  <main class="product-detail">
+    <div class="product-gallery">
+      <div class="main-image">
+        <img id="mainProductImage" src="https://via.placeholder.com/300" alt="صورة المنتج الرئيسية">
+      </div>
+      <div class="image-thumbnails">
+        <img class="thumbnail active" src="https://via.placeholder.com/60" alt="صورة مصغرة 1" onclick="changeImage(this)">
+        <img class="thumbnail" src="https://via.placeholder.com/60" alt="صورة مصغرة 2" onclick="changeImage(this)">
+        <img class="thumbnail" src="https://via.placeholder.com/60" alt="صورة مصغرة 3" onclick="changeImage(this)">
+      </div>
+    </div>
+
+    <div class="product-info">
+      <h1 id="productName">اسم المنتج</h1>
+      <div class="product-rating">
+        <span>⭐⭐⭐⭐⭐</span>
+        <span>(4.5)</span>
+      </div>
+      <div class="product-price">75 ر.س</div>
+
+      <div class="product-meta">
+        <div class="meta-item">
+          <span class="meta-label">الاسم التجاري:</span>
+          <span id="tradeName">غير محدد</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">الاسم العربي:</span>
+          <span id="arabicName">غير محدد</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">الاسم الإنجليزي:</span>
+          <span id="englishName">غير محدد</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">الشركة:</span>
+          <span id="productCompany">غير محدد</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">المنشأ:</span>
+          <span id="productOrigin">غير محدد</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">الحالة:</span>
+          <span class="in-stock">متوفر في المخزون</span>
+        </div>
+      </div>
+
+      <div class="product-actions">
+        <div class="quantity-selector">
+          <button class="qty-btn" onclick="decreaseQuantity()">-</button>
+          <span id="quantity">1</span>
+          <button class="qty-btn" onclick="increaseQuantity()">+</button>
+        </div>
+        <button class="add-to-cart-btn">أضف إلى السلة</button>
+      </div>
+    </div>
+
+    <!-- ✅ تبويبات المنتج -->
+    <div class="product-tabs">
+      <div class="tab-headers">
+        <button class="tab-header active" onclick="switchTab('description')">الوصف</button>
+        <button class="tab-header" onclick="switchTab('specifications')">المواصفات</button>
+        <button class="tab-header" onclick="switchTab('reviews')">التقييمات</button>
+      </div>
+
+      <div id="description" class="tab-content active">
+        <h3>وصف المنتج</h3>
+        <p id="productDescription">لا يوجد وصف متاح لهذا المنتج.</p>
+      </div>
+
+      <div id="specifications" class="tab-content">
+        <h3>المواصفات الفنية</h3>
+        <div class="specs-list">
+          <div class="spec-item">
+            <span class="spec-label">المادة الفعالة:</span>
+            <span id="activeMaterial">غير متوفر</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">التركيز:</span>
+            <span id="concentration">غير متوفر</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">ملاحظات السلامة:</span>
+            <span id="safetyNotes">لا يوجد</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ✅ نظام التقييمات -->
+<div id="reviews" class="tab-content">
+    <div class="review-summary">
+        <div class="average-rating">
+            <div class="rating-value" id="averageRating">4.5</div>
+            <div class="rating-count" id="ratingCount">(120 تقييم)</div>
+        </div>
+        <button class="add-review-btn" onclick="document.getElementById('reviewForm').scrollIntoView()">أضف تقييمك</button>
+    </div>
+
+    <div class="reviews-list" id="reviewList">
+        <!-- سيتم تحميل التقييمات هنا -->
+    </div>
+
+    <div class="add-review-section">
+        <h3>أضف تقييمك</h3>
+        <form id="reviewForm">
+            <div class="star-rating">
+                <span class="star" data-value="1">☆</span>
+                <span class="star" data-value="2">☆</span>
+                <span class="star" data-value="3">☆</span>
+                <span class="star" data-value="4">☆</span>
+                <span class="star" data-value="5">☆</span>
+            </div>
+            <input type="hidden" id="reviewRating">
+            <textarea id="reviewText" placeholder="شاركنا تجربتك مع هذا المنتج..." required></textarea>
+            <button type="submit">إرسال التقييم</button>
+        </form>
+    </div>
+</div>
+  </main>
+
+  <!-- تذييل الصفحة للهاتف -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <h3>منصتي الزراعية</h3>
+      <p>كل ما يحتاجه المزارع في مكان واحد</p>
+      
+      <div class="footer-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="products.html">المنتجات</a>
+        <a href="#">اتصل بنا</a>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>© <span id="yearSpan"></span> منصتي الزراعية. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <script src="js/mobile-main.js"></script>
+  <script src="data/pesticides.js"></script>
+  <script src="data/fertilizers.js"></script>
+  <script src="data/seeds.js"></script>
+  
+  <script>
+    // تحديث سنة حقوق النشر
+    document.getElementById('yearSpan').textContent = new Date().getFullYear();
+    
+    // دوال إدارة الكمية
+    function increaseQuantity() {
+      const quantityElement = document.getElementById('quantity');
+      let quantity = parseInt(quantityElement.textContent);
+      quantityElement.textContent = quantity + 1;
+    }
+    
+    function decreaseQuantity() {
+      const quantityElement = document.getElementById('quantity');
+      let quantity = parseInt(quantityElement.textContent);
+      if (quantity > 1) {
+        quantityElement.textContent = quantity - 1;
+      }
+    }
+    
+    // تبديل التبويبات
+    function switchTab(tabId) {
+      // إخفاء جميع المحتويات
+      document.querySelectorAll('.tab-content').forEach(tab => {
+        tab.classList.remove('active');
+      });
+      
+      // إلغاء تنشيط جميع العناوين
+      document.querySelectorAll('.tab-header').forEach(header => {
+        header.classList.remove('active');
+      });
+      
+      // إظهار المحتوى المحدد وتنشيط العنوان
+      document.getElementById(tabId).classList.add('active');
+      document.querySelector(`.tab-header[onclick="switchTab('${tabId}')"]`).classList.add('active');
+    }
+    
+    // تغيير الصورة الرئيسية عند النقر على الصورة المصغرة
+    function changeImage(thumbnail) {
+      // إلغاء تنشيط جميع الصور المصغرة
+      document.querySelectorAll('.thumbnail').forEach(thumb => {
+        thumb.classList.remove('active');
+      });
+      
+      // تنشيط الصورة المصغرة المحددة
+      thumbnail.classList.add('active');
+      
+      // تغيير الصورة الرئيسية
+      document.getElementById('mainProductImage').src = thumbnail.src;
+    }
+    
+    // تحميل بيانات المنتج بناءً على المعلمات في الرابط
+    function loadProductData() {
+      const params = new URLSearchParams(window.location.search);
+      const cat = params.get("cat");
+      const id = params.get("id");
+      
+      if (cat && id !== null) {
+        let products = [];
+        if (cat === "pesticides") products = pesticides.pesticides;
+        if (cat === "fertilizers") products = fertilizers.fertilizers;
+        if (cat === "seeds") products = seeds.seeds;
+        
+        const product = products[parseInt(id)];
+        if (product) {
+          // تحديث بيانات المنتج
+          document.getElementById('productName').textContent = product.variety || product.trade_name || product.name_ar || product.name_en || "منتج";
+          document.getElementById('tradeName').textContent = product.trade_name || "غير محدد";
+          document.getElementById('arabicName').textContent = product.name_ar || "غير محدد";
+          document.getElementById('englishName').textContent = product.name_en || "غير محدد";
+          document.getElementById('productCompany').textContent = product.company || "غير محدد";
+          document.getElementById('productOrigin').textContent = product.origin || "غير محدد";
+          document.getElementById('productPrice').textContent = product.price ? product.price + " ر.س" : "غير محدد";
+          document.getElementById('productDescription').textContent = product.usage || "لا يوجد وصف متاح لهذا المنتج.";
+          document.getElementById('activeMaterial').textContent = product.active || "غير متوفر";
+          document.getElementById('concentration').textContent = product.concentration || "غير متوفر";
+          document.getElementById('safetyNotes').textContent = product.safety || "لا يوجد";
+          
+          // تحديث الصور إذا كانت متاحة
+          if (product.image) {
+            document.getElementById('mainProductImage').src = product.image;
+            document.querySelectorAll('.thumbnail').forEach(thumb => {
+              thumb.src = product.image;
+            });
+          }
+        }
+      }
+    }
+    
+    // تحميل بيانات المنتج عند فتح الصفحة
+    document.addEventListener('DOMContentLoaded', loadProductData);
+  </script>
+  <script src="js/header.js"></script>
+  <script src="js/product-details.js"></script>
+  
+</body>
+</html>

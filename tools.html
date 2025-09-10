@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<title>منصتي الزراعية - الهاتف</title>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<meta content="منصتك الزراعية الشاملة.. من التربة إلى السوق. ابحث عن المنتجات والإرشادات والدعم المناسب لمزرعتك." name="description"/>
+<link href="css/mobile-only.css" rel="stylesheet"/>
+<link href="css/tools.css" rel="stylesheet"/></head>
+<body class="mobile-only"><div class="page-header"><a class="back-btn" href="index.html">⬅</a><h2>الأدوات الزراعية الذكية</h2></div>
+<!-- شريط حالة الاتصال -->
+<div aria-live="polite" class="net-banner" hidden="" id="netBanner"></div>
+<!-- الشريط العلوي المخصص للهواتف -->
+<!-- شريط البحث المخصص للهواتف -->
+<section class="mobile-search">
+<div aria-expanded="false" aria-haspopup="listbox" aria-owns="searchResults" class="search" role="combobox">
+<input aria-activedescendant="" aria-autocomplete="list" aria-controls="searchResults" autocomplete="off" id="searchInput" inputmode="search" placeholder="ابحث عن منتج، توجيه، سؤال أو شركة…" type="search"/>
+<button aria-label="مسح البحث" class="search-clear" hidden="" id="searchClear" type="button">×</button>
+<button aria-label="البحث بالصورة" class="camera-btn" id="cameraBtn">📷</button>
+</div>
+<ul class="search-results" hidden="" id="searchResults" role="listbox"></ul>
+</section>
+
+
+---</div></section><section class="page-content sections" id="tools-app"></section>
+<!-- نافذة تسجيل الدخول (مصممة للهاتف) -->
+<div class="modal" id="loginModal" style="display:none;">
+<div class="modal-content">
+<h2>تسجيل الدخول</h2>
+<form id="loginForm">
+<label for="role">نوع الحساب:</label>
+<select id="role" required="">
+<option value="">-- اختر --</option>
+<option value="visitor">زائر</option>
+<option value="farmer">مزارع</option>
+<option value="premium_farmer">مزارع مميز</option>
+<option value="retailer">تاجر تجزئة</option>
+<option value="distributor">موزع</option>
+</select>
+<div id="extraFields"></div>
+<button type="submit">دخول</button>
+</form>
+<p id="message"></p>
+</div>
+</div>
+<script src="js/auth.js"></script>
+<script src="js/mobile-main.js"></script>
+<script src="data/pesticides.js"></script>
+<script src="data/fertilizers.js"></script>
+<script src="data/seeds.js"></script>
+<script src="js/search.js"></script>
+<script src="js/tools.js"></script></body>
+</html>

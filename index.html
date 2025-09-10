@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<title>منصتي الزراعية - الهاتف</title>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<meta content="منصتك الزراعية الشاملة.. من التربة إلى السوق. ابحث عن المنتجات والإرشادات والدعم المناسب لمزرعتك." name="description"/>
+<link href="css/mobile-only.css" rel="stylesheet"/>
+</head>
+<body class="mobile-only">
+<!-- شريط حالة الاتصال -->
+<div aria-live="polite" class="net-banner" hidden="" id="netBanner"></div>
+<!-- الشريط العلوي المخصص للهواتف -->
+<header class="site-header" id="siteHeader">
+<button aria-label="فتح القائمة" class="menu-toggle">☰</button>
+<a aria-label="الانتقال للشاشة الرئيسية" class="logo" href="index.html">🌱 منصتي الزراعية</a>
+<button aria-label="تبديل الوضع" class="icon-btn" id="themeToggle" type="button">🌓</button>
+<!-- القائمة الجانبية للهاتف -->
+<nav aria-label="روابط رئيسية" class="main-nav">
+<a class="active" href="index.html">الرئيسية</a>
+<a href="products.html">المنتجات</a>
+<a aria-disabled="true" href="#">الدعم</a>
+<a href="#" id="dashboardLink" style="display:none;">لوحة التحكم</a>
+<button aria-label="تسجيل الخروج" class="icon-btn" id="logoutBtn" style="display:none;">🔓</button>
+</nav>
+</header>
+<!-- شريط البحث المخصص للهواتف -->
+<section class="mobile-search">
+<div aria-expanded="false" aria-haspopup="listbox" aria-owns="searchResults" class="search" role="combobox">
+<input aria-activedescendant="" aria-autocomplete="list" aria-controls="searchResults" autocomplete="off" id="searchInput" inputmode="search" placeholder="ابحث عن منتج، توجيه، سؤال أو شركة…" type="search"/>
+<button aria-label="مسح البحث" class="search-clear" hidden="" id="searchClear" type="button">×</button>
+<button aria-label="البحث بالصورة" class="camera-btn" id="cameraBtn">📷</button>
+</div>
+<ul class="search-results" hidden="" id="searchResults" role="listbox"></ul>
+</section>
+<!-- بانر رئيسي للهاتف -->
+<section class="hero">
+<h1>منصتك الزراعية الشاملة</h1>
+<p>من التربة إلى السوق. كل ما تحتاجه لمزرعتك في مكان واحد.</p>
+<button class="cta-button" onclick="scrollToSections()">استكشف الخدمات</button>
+</section>
+<!-- الأقسام الرئيسية مصممة للهواتف -->
+<section class="sections" id="mainSections"><h2 class="section-title">خدماتنا</h2><article class="card" onclick="location.href='products.html'">
+<div class="card-ico">📦</div>
+<h3>المنتجات</h3>
+<p>مبيدات، أسمدة، بذور… ابحث وفلتر وتواصل مع المورد.</p>
+<button class="card-button">استكشف المنتجات</button>
+</article><article class="card" onclick="location.href='early-warning.html'"><div class="card-ico">🌦️</div><h3>نظام الإنذار المبكر</h3><p>تنبيهات للمخاطر الجوية، المرضية والحشرية مع توصيات وقائية.</p><button class="card-button">الدخول</button></article><article class="card" onclick="location.href='companies.html'"><div class="card-ico">🏢</div><h3>دليل الشركات</h3><p>دليل الجهات والشركات المعتمدة مع التقييمات.</p><button class="card-button">الدخول</button></article><article class="card" onclick="location.href='mixing.html'"><div class="card-ico">🧪</div><h3>دليل خلط المبيدات</h3><p>توافقات الخلط وإرشادات وتعليمات السلامة.</p><button class="card-button">الدخول</button></article><article class="card" onclick="location.href='tools.html'"><div class="card-ico">📱</div><h3>الأدوات الزراعية الذكية</h3><p>حاسبات البذر والتسميد والري + محول الوحدات.</p><button class="card-button">الدخول</button></article><article class="card" onclick="location.href='calendar.html'"><div class="card-ico">📅</div><h3>الرزنامة الزراعية الذكية</h3><p>خطة مهام ديناميكية حسب موقعك والطقس.</p><button class="card-button">الدخول</button></article><article class="card" onclick="location.href='reports.html'"><div class="card-ico">🚨</div><h3>نظام البلاغات والمشكلات</h3><p>أبلغ عن مشكلة وتابع حالتها حتى الحل.</p><button class="card-button">الدخول</button></article></section>
+<!-- قسم المنتجات الشائعة للهاتف -->
+<section class="featured-products">
+<h2 class="section-title">منتجات شائعة</h2>
+<div class="product-scroller">
+<div class="product-item">
+<img alt="مبيد آفات" src="https://via.placeholder.com/150"/>
+<h4>مبيد الآفات الزراعية</h4>
+<p>25 ر.س</p>
+</div>
+<div class="product-item">
+<img alt="سماد طبيعي" src="https://via.placeholder.com/150"/>
+<h4>سماد طبيعي</h4>
+<p>35 ر.س</p>
+</div>
+<div class="product-item">
+<img alt="بذور قمح" src="https://via.placeholder.com/150"/>
+<h4>بذور قمح</h4>
+<p>15 ر.س</p>
+</div>
+</div>
+</section>
+<!-- تذييل الصفحة للهاتف -->
+<footer class="site-footer">
+<div class="footer-content">
+<h3>منصتي الزراعية</h3>
+<p>من التربة إلى السوق. كل ما يحتاجه المزارع في مكان واحد.</p>
+<div class="footer-links">
+<a href="#">عن المنصة</a>
+<a href="#">اتصل بنا</a>
+<a href="#">الأسئلة الشائعة</a>
+<a href="#">شروط الخدمة</a>
+</div>
+<div class="social-links">
+<a aria-label="فيسبوك" href="#">f</a>
+<a aria-label="تويتر" href="#">𝕏</a>
+<a aria-label="انستغرام" href="#">◎</a>
+</div>
+</div>
+<div class="copyright">
+<p>© <span id="yearSpan"></span> منصتي الزراعية. جميع الحقوق محفوظة.</p>
+</div>
+</footer>
+<!-- نافذة تسجيل الدخول (مصممة للهاتف) -->
+<div class="modal" id="loginModal" style="display:none;">
+<div class="modal-content">
+<h2>تسجيل الدخول</h2>
+<form id="loginForm">
+<label for="role">نوع الحساب:</label>
+<select id="role" required="">
+<option value="">-- اختر --</option>
+<option value="visitor">زائر</option>
+<option value="farmer">مزارع</option>
+<option value="premium_farmer">مزارع مميز</option>
+<option value="retailer">تاجر تجزئة</option>
+<option value="distributor">موزع</option>
+</select>
+<div id="extraFields"></div>
+<button type="submit">دخول</button>
+</form>
+<p id="message"></p>
+</div>
+</div>
+<script src="js/auth.js"></script>
+<script src="js/mobile-main.js"></script>
+<script src="data/pesticides.js"></script>
+<script src="data/fertilizers.js"></script>
+<script src="data/seeds.js"></script>
+<script src="js/search.js"></script>
+</body>
+</html>

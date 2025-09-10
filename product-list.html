@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>قائمة المنتجات - منصتي الزراعية</title>
+  <link rel="stylesheet" href="css/mobile-only.css">
+  <link rel="stylesheet" href="css/products.css">
+</head>
+<body class="mobile-only">
+  
+  <!-- شريط حالة الاتصال -->
+  <div id="netBanner" class="net-banner" aria-live="polite" hidden></div>
+
+  <!-- الشريط العلوي المخصص للهواتف -->
+  <header id="siteHeader" class="site-header">
+    <button class="menu-toggle" aria-label="فتح القائمة">☰</button>
+    <a class="logo" href="index.html" aria-label="الانتقال للشاشة الرئيسية">🌱 المنتجات</a>
+    <button id="themeToggle" class="icon-btn" type="button" aria-label="تبديل الوضع">🌓</button>
+
+    <!-- القائمة الجانبية للهاتف -->
+    <nav class="main-nav" aria-label="روابط رئيسية">
+      <a href="index.html">الرئيسية</a>
+      <a href="products.html" class="active">المنتجات</a>
+      <a href="#" aria-disabled="true">التوجيهات</a>
+      <a href="#" aria-disabled="true">الدعم</a>
+      <button id="logoutBtn" class="icon-btn" style="display:none;" aria-label="تسجيل الخروج">🔓</button>
+    </nav>
+  </header>
+
+  <!-- شريط البحث المخصص للهواتف -->
+  <section class="mobile-search">
+    <div class="search" role="combobox" aria-haspopup="listbox" aria-owns="searchResults" aria-expanded="false">
+      <input id="searchInput" type="search" inputmode="search"
+             placeholder="ابحث عن منتج زراعي..."
+             aria-autocomplete="list" aria-controls="searchResults" aria-activedescendant=""
+             autocomplete="off">
+      <button id="searchClear" class="search-clear" type="button" aria-label="مسح البحث" hidden>×</button>
+      <button id="cameraBtn" class="camera-btn" aria-label="البحث بالصورة">📷</button>
+    </div>
+    <ul id="searchResults" class="search-results" role="listbox" hidden></ul>
+  </section>
+
+  <!-- ✅ شريط النتائج والترتيب -->
+  <div class="results-header">
+    <span id="resultCount">0 نتيجة</span>
+    <select id="sortOptions">
+      <option value="">الأحدث</option>
+      <option value="priceAsc">السعر: من الأقل</option>
+      <option value="priceDesc">السعر: من الأعلى</option>
+      <option value="rating">التقييم</option>
+    </select>
+  </div>
+
+  <!-- ✅ مكان عرض المنتجات -->
+  <div class="products-list" id="productGrid">
+    <!-- سيتم ملء هذا القسم بالمنتجات عبر JavaScript -->
+  </div>
+
+  <!-- ✅ الفلترة -->
+  <div class="filters">
+    <input type="text" id="filterCompany" placeholder="بحث بالشركة">
+    <input type="text" id="filterOrigin" placeholder="بحث بالمنشأ">
+    <input type="number" id="minPrice" placeholder="أقل سعر">
+    <input type="number" id="maxPrice" placeholder="أعلى سعر">
+    <select id="filterRating">
+      <option value="">كل التقييمات</option>
+      <option value="1">⭐ فما فوق</option>
+      <option value="2">⭐⭐ فما فوق</option>
+      <option value="3">⭐⭐⭐ فما فوق</option>
+      <option value="4">⭐⭐⭐⭐ فما فوق</option>
+      <option value="5">⭐⭐⭐⭐⭐</option>
+    </select>
+    <button id="applyFilters">تطبيق الفلاتر</button>
+  </div>
+
+  <!-- ✅ البحث بالنص -->
+  <div class="search-bar">
+    <input type="text" id="searchInputList" placeholder="ابحث عن منتج...">
+    <button id="searchBtn">بحث</button>
+  </div>
+
+  <!-- تذييل الصفحة للهاتف -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <h3>منصتي الزراعية</h3>
+      <p>كل ما يحتاجه المزارع في مكان واحد</p>
+      
+      <div class="footer-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="products.html">المنتجات</a>
+        <a href="#">اتصل بنا</a>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>© <span id="yearSpan"></span> منصتي الزراعية. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <script src="js/mobile-main.js"></script>
+  <script src="js/search.js"></script>
+  <script src="data/pesticides.js"></script>
+  <script src="data/fertilizers.js"></script>
+  <script src="data/seeds.js"></script>
+  <script src="js/products.js"></script>
+
+  <script src="js/header.js"></script>
+</body>
+</html>

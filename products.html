@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>المنتجات - منصتي الزراعية</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <link rel="stylesheet" href="css/mobile-only.css">
+  <link rel="stylesheet" href="css/products.css">
+</head>
+<body class="mobile-only">
+  
+  <!-- شريط حالة الاتصال -->
+  <div id="netBanner" class="net-banner" aria-live="polite" hidden></div>
+
+  <!-- الشريط العلوي المخصص للهواتف -->
+  <header id="siteHeader" class="site-header">
+    <button class="menu-toggle" aria-label="فتح القائمة">☰</button>
+    <a class="logo" href="index.html" aria-label="الانتقال للشاشة الرئيسية">🌱 المنتجات</a>
+    <button id="themeToggle" class="icon-btn" type="button" aria-label="تبديل الوضع">🌓</button>
+
+    <!-- القائمة الجانبية للهاتف -->
+    <nav class="main-nav" aria-label="روابط رئيسية">
+      <a href="index.html">الرئيسية</a>
+      <a href="products.html" class="active">المنتجات</a>
+      <a href="#" aria-disabled="true">التوجيهات</a>
+      <a href="#" aria-disabled="true">الدعم</a>
+      <button id="logoutBtn" class="icon-btn" style="display:none;" aria-label="تسجيل الخروج">🔓</button>
+    </nav>
+  </header>
+
+  <!-- شريط البحث المخصص للهواتف -->
+  <section class="mobile-search">
+    <div class="search" role="combobox" aria-haspopup="listbox" aria-owns="searchResults" aria-expanded="false">
+      <input id="searchInput" type="search" inputmode="search"
+             placeholder="ابحث عن منتج زراعي..."
+             aria-autocomplete="list" aria-controls="searchResults" aria-activedescendant=""
+             autocomplete="off">
+      <button id="searchClear" class="search-clear" type="button" aria-label="مسح البحث" hidden>×</button>
+      <button id="cameraBtn" class="camera-btn" aria-label="البحث بالصورة">📷</button>
+    </div>
+    <ul id="searchResults" class="search-results" role="listbox" hidden></ul>
+  </section>
+
+  <!-- الفئات الرئيسية -->
+  <section class="categories-section">
+    <h2 class="section-title">فئات المنتجات</h2>
+    
+    <div class="categories-grid">
+      <div class="category-card" data-category="pesticides" onclick="location.href='product-list.html?cat=pesticides'">
+        <div class="category-icon">🐞</div>
+        <h3>المبيدات</h3>
+        <p>مبيدات آمنة وفعالة لمحاصيلك</p>
+      </div>
+      
+      <div class="category-card" data-category="fertilizers" onclick="location.href='product-list.html?cat=fertilizers'">
+        <div class="category-icon">🌿</div>
+        <h3>الأسمدة</h3>
+        <p>أسمدة طبيعية وكيميائية</p>
+      </div>
+      
+      <div class="category-card" data-category="seeds" onclick="location.href='product-list.html?cat=seeds'">
+        <div class="category-icon">🌱</div>
+        <h3>البذور</h3>
+        <p>بذور معتمدة وذات جودة عالية</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- منتجات متميزة -->
+  <section class="featured-section">
+    <h2 class="section-title">منتجات متميزة</h2>
+    
+    <div class="products-scroller">
+      <div class="product-card" onclick="location.href='product-details.html?cat=pesticides&id=0'">
+        <div class="product-image">
+          <img src="https://via.placeholder.com/150" alt="مبيد أفيدا">
+        </div>
+        <div class="product-info">
+          <h3>مبيد أفيدا</h3>
+          <p class="product-company">شركة باير</p>
+          <div class="product-rating">⭐ 4.5</div>
+          <p class="product-price">75 ر.س</p>
+        </div>
+      </div>
+      
+      <div class="product-card" onclick="location.href='product-details.html?cat=fertilizers&id=0'">
+        <div class="product-image">
+          <img src="https://via.placeholder.com/150" alt="سماد نتروجين">
+        </div>
+        <div class="product-info">
+          <h3>سماد النتروجين</h3>
+          <p class="product-company">شركة سابك</p>
+          <div class="product-rating">⭐ 4.2</div>
+          <p class="product-price">45 ر.س</p>
+        </div>
+      </div>
+      
+      <div class="product-card" onclick="location.href='product-details.html?cat=seeds&id=0'">
+        <div class="product-image">
+          <img src="https://via.placeholder.com/150" alt="بذور قمح">
+        </div>
+        <div class="product-info">
+          <h3>بذور قمح</h3>
+          <p class="product-company">مزرعة النخيل</p>
+          <div class="product-rating">⭐ 4.7</div>
+          <p class="product-price">32 ر.س</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- تذييل الصفحة للهاتف -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <h3>منصتي الزراعية</h3>
+      <p>كل ما يحتاجه المزارع في مكان واحد</p>
+      
+      <div class="footer-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="products.html">المنتجات</a>
+        <a href="#">اتصل بنا</a>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>© <span id="yearSpan"></span> منصتي الزراعية. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <script src="js/mobile-main.js"></script>
+  <script src="js/search.js"></script>
+
+  <script>
+// هذا الكود يحفظ الفئة المختارة لتستخدم في product-list.html
+  document.addEventListener('DOMContentLoaded', function() {
+  const categoryCards = document.querySelectorAll('.category-card');
+  
+  categoryCards.forEach(card => {
+    card.addEventListener('click', function() {
+      const category = this.getAttribute('data-category');
+      // حفظ الفئة المختارة لتستخدم لاحقاً
+      localStorage.setItem('selectedCategory', category);
+    });
+  });
+  });
+  </script>
+  <script src="js/header.js"></script>
+</body>
+</html>
